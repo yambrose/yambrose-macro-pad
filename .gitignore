@@ -1,0 +1,23 @@
+# KiCad lock files
+*.lck
+
+# KiCad auto-save / backup
+*.bak
+_autosave-*
+
+# KiCad cache files
+fp-info-cache
+cache/
+*.cache
+
+# Generated Gerber files
+Gerbers/
+
+# KiCad project history
+.history/
+.step
+
+# OS junk files
+Thumbs.db
+.DS_Store
+desktop.ini
